@@ -17,8 +17,8 @@
 
 ### 🛠️ Tech Stack & Tools
 *(Jo tools aap use karte hain wo yahan rakhein, baaki hata dein)*
-- **Mobile & Web:** Android / Flutter / React / HTML & CSS / JavaScript
-- **Backend & Tools:** Firebase / Git & GitHub / VS Code / Android Studio
+- **Mobile & Web:** Google Ai Studio / Flutter / JavaScript
+- **Backend & Tools:** Firebase / Git & GitHub / Back4app 
 
 ### 📺 Watch My Tutorials
 👉 Check out my latest videos on **[YouTube - Tech With Waqar](https://www.youtube.com/@techwithwaqar)**
